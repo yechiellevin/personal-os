@@ -17,7 +17,7 @@ The canonical daily desk plan will be stored in the repository as:
 daily-plans/YYYY-MM-DD.md
 ```
 
-The file will contain the date, primary objective, priority tasks with task IDs and names, secondary tasks, blockers, operating notes, and an end-of-day success condition.
+The file will contain the date, primary objective, priority tasks identified under the [task reference and disclosure rules in the Operations Manual](../../../Operations-Manual-v0.2.md), secondary tasks, blockers, operating notes, and an end-of-day success condition.
 
 A PDF may still be generated as a printable convenience, but it is not the system of record.
 

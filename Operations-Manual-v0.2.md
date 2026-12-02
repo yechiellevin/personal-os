@@ -88,7 +88,11 @@ Review the Curiosity Queue during weekly planning and intentionally promote item
 
 On schedulable days, the daily standup begins with an underlying situation review of the current SentinelTask task data. Apply Effective Date first, then Calendar Availability, then evaluate active tasks using Priority, State, deadlines, dependencies, current context, and the scheduling principles in this manual.
 
-When referencing a task in the situation review, chat summary, or desk plan, always include its task ID and name or a clear paraphrase of the name.
+Use the literal SentinelTask title unless it introduces ambiguity. Format a literal title as **Task name** (Status). If the literal title introduces ambiguity, use a clear paraphrase in this format.
+
+> the "paraphrased name" task (Status)
+
+Use the current SentinelTask status in plain text parentheses in both formats. In daily desk plans, related email notifications, and Chief of Staff summaries, omit SentinelTask IDs by default. When names collide, disambiguate using status, parent task, or the creation date recorded in the diary. Show the ID only if those details still leave ambiguity. Retain IDs internally only when they help the automation. Markdown comments in public copies expose IDs in raw files and diffs. Keep company names in SentinelTask and privately delivered desk plans. Whether to include company names in public GitHub copies remains undecided.
 
 The daily Situation Report covers:
 
@@ -108,7 +112,7 @@ The daily standup produces a concise execution artifact stored as:
 daily-plans/YYYY-MM-DD.md
 ```
 
-The desk plan should be concise enough to function as a one-page working document and includes the date, primary objective, priority tasks with task IDs and names, secondary tasks, blockers, operating notes, and an end-of-day success condition.
+The desk plan should be concise enough to function as a one-page working document and includes the date, primary objective, priority tasks identified using the task-reference format above, secondary tasks, blockers, operating notes, and an end-of-day success condition.
 
 The desk plan is the concrete, canonical output of the standup. It does not replace the underlying situation review or the task database.
 
@@ -141,7 +145,7 @@ Until SentinelTask is published, external workflows may read it through the auth
 The repository is part of the POS system of record.
 
 - `main` is canonical and should be protected.
-- Normal changes are made on dedicated branches and proposed through pull requests.
+- Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges.
 - Direct writes to `main` are exceptional and require explicit user authorization for the specific change.
 - Repository controls should enforce the pull-request requirement for all actors that can write, including administrators and connected applications where supported.
 - Required approving reviews are optional; the pull-request requirement should not create a self-approval deadlock for a single-user repository.

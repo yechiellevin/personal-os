@@ -33,7 +33,7 @@ Use the literal SentinelTask title unless it introduces ambiguity. Format a lite
 
 Use the current SentinelTask status in plain text parentheses in both formats. In daily desk plans, related email notifications, and Chief of Staff summaries, omit SentinelTask IDs by default. When names collide, disambiguate using status, parent task, or the creation date recorded in the diary. Show the ID only if those details still leave ambiguity. Retain IDs internally only when they help the automation. Markdown comments in public copies expose IDs in raw files and diffs. Keep company names in SentinelTask and privately delivered desk plans. Whether to include company names in public GitHub copies remains undecided.
 
-Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges. Before relying on a separate GitHub machine account or private repository access, verify that both the hosted standup and Base44 can use that identity to access `yechiellevin/personal-os` privately and that the required operations work. Report access failures through the normal workflow.
+Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges.
 ```
 
 Only one hosted daily-standup automation should be enabled. Superseded duplicates should remain disabled and be removed once the canonical automation is verified.
@@ -59,5 +59,5 @@ Use the literal SentinelTask title unless it introduces ambiguity. Format a lite
 
 Use the current SentinelTask status in plain text parentheses in both formats. In daily desk plans, related email notifications, and Chief of Staff summaries, omit SentinelTask IDs by default. When names collide, disambiguate using status, parent task, or the creation date recorded in the diary. Show the ID only if those details still leave ambiguity. Retain IDs internally only when they help the automation. Markdown comments in public copies expose IDs in raw files and diffs. Keep company names in SentinelTask and privately delivered desk plans. Whether to include company names in public GitHub copies remains undecided.
 
-Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges. Before relying on a separate GitHub machine account or private repository access, verify that both the hosted standup and Base44 can use that identity to access `yechiellevin/personal-os` privately and that the required operations work. Report access failures through the normal workflow.
+Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges.
 ```

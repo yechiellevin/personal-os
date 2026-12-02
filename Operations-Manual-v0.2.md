@@ -145,7 +145,7 @@ Until SentinelTask is published, external workflows may read it through the auth
 The repository is part of the POS system of record.
 
 - `main` is canonical and should be protected.
-- Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges. Before relying on a separate GitHub machine account or private repository access, verify that both the hosted standup and Base44 can use that identity to access `yechiellevin/personal-os` privately and that the required operations work. Report access failures through the normal workflow.
+- Make repository writes on dedicated working branches and open pull requests targeting `main`. Only Yechiel merges.
 - Direct writes to `main` are exceptional and require explicit user authorization for the specific change.
 - Repository controls should enforce the pull-request requirement for all actors that can write, including administrators and connected applications where supported.
 - Required approving reviews are optional; the pull-request requirement should not create a self-approval deadlock for a single-user repository.

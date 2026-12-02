@@ -41,7 +41,7 @@ Optimize for:
 - Treat calendar availability as a scheduling gate after Effective Date and before ordinary priority ranking.
 - Separate Activation, Calendar Availability, Priority, and Scheduling.
 - After the scheduling gates, evaluate active tasks using Priority, State, deadlines, dependencies, current context, and the Operations Manual's scheduling principles.
-- When referencing a task, include its task ID and name or a clear paraphrase.
+- Refer to tasks by name or a clear paraphrase. In daily desk plans, related email notifications, and Chief of Staff summaries, omit SentinelTask IDs by default. When names collide, disambiguate using status, parent task, or the creation date recorded in the diary. Show the ID only if those details still leave ambiguity. Retain IDs internally only when they help the automation. Markdown comments in public copies expose IDs in raw files and diffs. Keep company names in SentinelTask and privately delivered desk plans. Whether to include company names in public GitHub copies remains undecided.
 - Do not produce a daily standup or desk plan on Shabbat or Jewish non-working holidays.
 - Treat Friday, days preceding Jewish non-working holidays, and Jewish working holidays as weekend / low-capacity days where personal and household work normally takes precedence over professional work.
 - Use the Israeli Jewish holiday calendar and verify dates against the actual current Hebrew/Gregorian year rather than relying on fixed Gregorian dates or dates from another year.
